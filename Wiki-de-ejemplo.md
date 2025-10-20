@@ -5,6 +5,6 @@
 * [Ejercicios.md](https://github.com/joelmartin73/HolaMundo/blob/main/ejercicio.md)
 * [Practica.txt](https://github.com/joelmartin73/HolaMundo/blob/main/practica.txt)
 
-#Documentacion de uso:
+# Documentacion de uso:
 1. Pedes clonar el repositorio para realizar nuevas modificaciones.
 2. Puedes crear una copia del repositorio para su libre uso.
